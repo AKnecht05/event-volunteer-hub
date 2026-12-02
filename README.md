@@ -178,7 +178,7 @@ Sign in using the superuser credentials you created.
 
 Password reset works in local development without any extra setup. Reset emails are printed in the terminal running `python manage.py runserver` instead of being sent, so you can copy the reset link from there. No email account is needed.
 
-For a real deployment, set `EMAIL_BACKEND` (and your email provider's SMTP settings) and `DEFAULT_FROM_EMAIL` in `.env`. See `.env_example`.
+Production email delivery is **not configured yet**. The application currently reads only `EMAIL_BACKEND` and `DEFAULT_FROM_EMAIL` from `.env`. Sending real emails will require additional deployment work, such as choosing an email provider and adding its SMTP settings (host, port, username, password, and TLS) to `config/settings.py` and `.env_example`. Until then, password reset emails can only be viewed in the terminal during local development.
 
 **Note:** in the terminal, long links may be split across two lines with an `=` at the end of the first line. Remove the `=` and join the lines before opening the link.
 
