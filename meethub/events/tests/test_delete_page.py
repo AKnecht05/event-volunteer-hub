@@ -21,8 +21,8 @@ class EventDeletePageTest(TestCase):
 
         #Create a category and an event
 
-        self.category = Category.objects.create(name = "Community", description = "Community service events")
-        self.event = Event.objects.create(name = "Park Cleanup", venue = "Central Park", date=datetime.date(2027,1,1), time=datetime.time(8, 30), category = self.category, creator =self.account)
+        self.category, _ = Category.objects.get_or_create(name = "Community", defaults = {"description": "Community service events"})
+        self.event = Event.objects.create(name = "Park Cleanup", details = "Bring gloves", venue = "Central Park", date=datetime.date(2027,1,1), start_time=datetime.time(8, 30), end_time=datetime.time(11, 0), capacity = 10, category = self.category, creator =self.account)
 
         self.delete_url = reverse('events:event-delete', kwargs={'pk':self.event.pk})
 
@@ -37,12 +37,13 @@ class EventDeletePageTest(TestCase):
         self.assertTemplateUsed(response, 'events/delete.html')
 
     def test_delete_page_shows_event_details(self):
-        """The page shows the event's name, date, time, and venue."""
+        """The page shows the event's name, date, start and end time, and venue."""
         response = self.client.get(self.delete_url)
-        # Date and time are checked in the format that the template displays them in
+        # Date and times are checked in the format that the template displays them in
         self.assertContains(response,"Park Cleanup")
         self.assertContains(response, formats.date_format(self.event.date, "DATE_FORMAT"))
-        self.assertContains(response, formats.time_format(self.event.time, "TIME_FORMAT"))
+        self.assertContains(response, formats.time_format(self.event.start_time, "TIME_FORMAT"))
+        self.assertContains(response, formats.time_format(self.event.end_time, "TIME_FORMAT"))
         self.assertContains(response,"Central Park")
 
     
