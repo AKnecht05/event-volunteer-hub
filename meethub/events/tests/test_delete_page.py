@@ -46,4 +46,9 @@ class EventDeletePageTest(TestCase):
         self.assertContains(response, formats.time_format(self.event.end_time, "TIME_FORMAT"))
         self.assertContains(response,"Central Park")
 
-    
+    def test_delete_forever_deletes_event(self):
+        """Submitting Delete Forever deletes the event and returns to the event list with a success message."""
+        response = self.client.post(self.delete_url, follow=True)
+        self.assertRedirects(response, reverse('events:event-list'))
+        self.assertFalse(Event.objects.filter(pk=self.event.pk).exists())
+        self.assertContains(response, "Park Cleanup was deleted successfully")
