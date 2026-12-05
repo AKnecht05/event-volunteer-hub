@@ -52,15 +52,15 @@ class CommentCreate(SuccessMessageMixin, generic.CreateView):
     success_message = 'Comment was added successfully'
 
     def form_valid(self, form):
-        form.instance = form.save(commit=False)
-        form.instance.event = self.get_object(queryset=Event.objects.all())
+        event = get_object_or_404(Event, pk=self.kwargs['pk'])
+        form.instance.event = event
         form.instance.created_by = self.request.user
-        # create_action(self.request.user, 'added a comment', form.instance)
-        form.save()
-        return super().form_valid(form)
+        response = super().form_valid(form)
+        create_action(self.request.user, 'added a comment', self.object)
+        return response
 
     def get_success_url(self):
-        return reverse_lazy('events:event-detail', kwargs={'pk': self.get_object(Event.objects.all()).pk})
+        return reverse_lazy('events:event-detail', kwargs={'pk': self.object.event_id})
 
 
 class EventDetail(LoginRequiredMixin, View):
@@ -83,7 +83,6 @@ class EventCreate(LoginRequiredMixin, SuccessMessageMixin, EventFormMixin, gener
     model = Event
     template_name = 'events/create_form.html'
     form_class = EventForm
-    # fields = ('category', 'name', 'details', 'venue', 'time', 'date')
     context_object_name = 'event'
     success_message = "%(name)s was created successfully"
     def form_valid(self, form):
@@ -98,7 +97,7 @@ class EventUpdate(LoginRequiredMixin, UserPassesTestMixin, SuccessMessageMixin, 
     model = Event
     template_name = 'events/update_form.html'
     template_name_suffix = '_update_form'
-    fields = ('category', 'name', 'details', 'venue', 'time', 'date',)
+    fields = ('category', 'name', 'details', 'venue', 'start_time', 'end_time', 'date',)
     success_message = "%(name)s was updated successfully"
 
     def test_func(self):
@@ -112,9 +111,6 @@ class EventDelete(LoginRequiredMixin, UserPassesTestMixin, SuccessMessageMixin, 
     context_object_name = 'event'
     success_message = "%(name)s was deleted successfully"
 
-    def test_func(self):
-        event = self.get_object()
-        return event.creator == self.request.user
 
 @login_required()
 def attend_event(request, event_id):
