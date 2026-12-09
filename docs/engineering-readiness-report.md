@@ -63,7 +63,7 @@ Work this semester focused on making the inherited application reliable and usab
 | Relational database models | Foundation for future volunteer features. | Merged: [#29](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/29). Backend only; no user workflow yet. |
 
 **Not yet integrated:**
-- [PR #75](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/75): replaces the remaining "MeetHub" branding with "Event Volunteer Hub" ([#74](https://github.com/Community-TOS-Projects/event-volunteer-hub/issues/74)). Verified and merges cleanly with `main`; awaiting review.
+- [PR #75](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/75): replaces the remaining "MeetHub" branding with "Event Volunteer Hub" ([#74](https://github.com/Community-TOS-Projects/event-volunteer-hub/issues/74)). Open; some changes are still needed before it is ready to merge.
 - [PR #73](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/73): event search and category filter. Open; awaiting review.
 - PRs [#60](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/60), [#61](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/61), [#62](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/62), and [#69](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/69) are behind `main` and need conflict resolution or closing before they can be integrated.
 
