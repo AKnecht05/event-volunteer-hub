@@ -15,8 +15,6 @@ The Event Volunteer Hub (EVM) is an open-source, responsive web application inte
 
 Development during the Fall 2026 semester has been guided by the approved [Proposal v2.0](https://github.com/Community-TOS-Projects/event-volunteer-hub/blob/main/docs/EventVolunteerManagement_Proposal_v2.0.pdf), which defines the core functional requirements and target user workflows for the platform. Rather than a finished production delivery, EVM is currently an active, evolving adaptation of the inherited MeetHub application. This report documents the verified capabilities merged into the `main` branch as of December 2026, distinguishes completed work from open pull requests and backend-only foundations, and outlines the remaining limitations and priorities for future contributors.
 
-Development during the Fall 2026 semester has been guided by the approved [Proposal v2.0](https://github.com/Community-TOS-Projects/event-volunteer-hub/blob/main/docs/EventVolunteerManagement_Proposal_v2.0.pdf), which defines the core functional requirements and target user workflows for the platform. Rather than a finished production delivery, EVM is currently an active, evolving adaptation of the inherited MeetHub application. This report documents the verified capabilities merged into the `main` branch as of December 2026, distinguishes completed work from open pull requests and backend-only foundations, and outlines the remaining limitations and priorities for future contributors.
-
 ## 2. Current Functionality
 
 <!-- Describe what a person can actually accomplish in the current verified application.
