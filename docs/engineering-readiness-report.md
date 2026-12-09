@@ -11,14 +11,9 @@
 
 ## 1. Project Overview
 
-<!-- In a brief paragraph or two:
-- What is EVM intended to help nonprofit organizations, coordinators, and volunteers accomplish?
-- How is the approved Proposal v2.0 being used to guide the project?
-- What is the current project stage? Explain that this is an evolving adaptation of the inherited MeetHub application, not a completed delivery.
-- Link to the approved proposal and any useful project-direction EDL rather than restating the requirements in full.
--->
+The Event Volunteer Hub (EVM) is an open-source, responsive web application intended to centralize nonprofit event creation, volunteer registration, shift scheduling, task assignment, and attendance tracking. Designed to support nonprofit organizations, event coordinators, and community volunteers, EVM aims to streamline event logistics by giving coordinators tools to organize events and assign roles while providing volunteers with a clear interface to browse opportunities, register for shifts, and track participation. While several of these capabilities are not yet implemented as complete end-to-end user workflows, they represent the core target functionality guiding the platform's design.
 
-[Summarize the project's purpose, users, and present stage.]
+Development during the Fall 2026 semester has been guided by the approved [Proposal v2.0](https://github.com/Community-TOS-Projects/event-volunteer-hub/blob/main/docs/EventVolunteerManagement_Proposal_v2.0.pdf), which defines the core functional requirements and target user workflows for the platform. Rather than a finished production delivery, EVM is currently an active, evolving adaptation of the inherited MeetHub application. This report documents the verified capabilities merged into the `main` branch as of December 2026, distinguishes completed work from open pull requests and backend-only foundations, and outlines the remaining limitations and priorities for future contributors.
 
 ## 2. Current Functionality
 
