@@ -43,19 +43,24 @@ Include a link to relevant evidence where possible (merged PR, test, screenshot,
 
 ## 3. Engineering Progress
 
-<!-- Identify a few of the most meaningful engineering improvements this semester.
-For each, state the problem addressed, the resulting improvement, and why it matters to users or future maintainers.
-Link to merged PRs and relevant EDLs. Do not describe an unmerged PR as completed work; if important, mark it pending.
-This is a synthesis, not a chronological list of every commit.
--->
+Work this semester focused on making the inherited application reliable and usable for volunteer events, and on defining requirements so future features are built correctly. All items below are merged into `main` unless marked otherwise.
 
 | Improvement | Why it matters | Integration status / evidence |
 | --- | --- | --- |
-| [Significant improvement 1] | [User or engineering benefit] | [Merged PR and/or EDL link; verification] |
-| [Significant improvement 2] | [User or engineering benefit] | [Merged PR and/or EDL link; verification] |
-| [Significant improvement 3] | [User or engineering benefit] | [Merged PR and/or EDL link; verification] |
+| Fixed event attendance and added regression tests | Signing up to attend an event works reliably, and tests catch it if it breaks again. | Merged: [#6](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/6), [#18](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/18) |
+| Event categories, date field, and volunteer capacity | Coordinators can organize events and set how many volunteers they need, a first step toward the proposal's capacity limits. | Merged: [#20](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/20), [#19](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/19), [#67](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/67) |
+| Password reset | Users who forget their password can recover their account. Production email delivery is not yet configured. | Merged: [#57](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/57) |
+| Event browsing and sharing | Volunteers can scan events in a list view and share events with others. | Merged: [#53](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/53), [#59](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/59) |
+| Account navigation fixes | Users can log out and move between the login and sign-up pages. | Merged: [#16](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/16), [#24](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/24) |
+| Event edit and delete restricted to the event's creator | Before this, any signed-in user could edit or delete any event by going to its URL. Now only the creator can, which protects event data from accidental or malicious changes. | Merged: [#38](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/38) |
+| Event delete page fixed | The delete page crashed because its template was never closed, and it showed misleading notification text. It now loads and works correctly, and a test confirms that deleting an event actually removes it. | Merged: [#58](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/58) |
+| Requirements for roles, shifts, and volunteer sign-up | Future teams have agreed definitions to build from instead of guessing. | Merged (documentation): [#25](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/25), [#27](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/27), [#39](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/39) |
+| Relational database models | Foundation for future volunteer features. | Merged: [#29](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/29). Backend only; no user workflow yet. |
 
-**Not yet integrated:** [Briefly identify any high-value pending PRs and their blockers, with links. Omit if none.]
+**Not yet integrated:**
+- [PR #75](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/75): replaces the remaining "MeetHub" branding with "Event Volunteer Hub" ([#74](https://github.com/Community-TOS-Projects/event-volunteer-hub/issues/74)). Open; some changes are still needed before it is ready to merge.
+- [PR #73](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/73): adds event search plus category, date, and venue filters. Open; awaiting review.
+- PRs [#60](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/60), [#61](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/61), [#62](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/62), and [#69](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/69) are behind `main` and need conflict resolution or closing before they can be integrated.
 
 ## 4. Known Issues and Limitations
 
