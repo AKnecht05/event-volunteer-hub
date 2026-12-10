@@ -136,8 +136,8 @@ Record client responses after the presentation and link follow-up issues/EDLs as
 
 | Question / decision needed | Why the answer matters | Related requirement or issue | Client response / follow-up |
 | --- | --- | --- | --- |
-| [Specific question 1] | [What implementation choice depends on the answer?] | [Link] | [To be recorded] |
-| [Specific question 2] | [What implementation choice depends on the answer?] | [Link] | [To be recorded] |
+| When a volunteer signs up, should they be confirmed immediately or wait for Coordinator approval? If approval is required, should every organization use the same rule, or should each organization, event, or shift decide whether approval is required? Also, should a pending approval request reserve a spot? | This determines whether volunteers need approval, where that approval rule is set, and how event and shift capacity is calculated while requests are pending. | [Issue #68 - Add a chaperone confirmation workflow for volunteers under 18](https://github.com/Community-TOS-Projects/event-volunteer-hub/issues/68), [Issue #54 - Add volunteer shifts](https://github.com/Community-TOS-Projects/event-volunteer-hub/issues/54) | [To be recorded] |
+| Can a person have a different role in different organizations? For example, could they be a Coordinator for Organization A and a Volunteer for Organization B? | The answer determines whether roles belong to the whole account or to each organization membership. It is important because the app must check the user's role for the organization they are currently using. | [Issue #70 - Role-Based Account Structure](https://github.com/Community-TOS-Projects/event-volunteer-hub/issues/70), [Issue #72 - Organization Membership and Ownership Structure](https://github.com/Community-TOS-Projects/event-volunteer-hub/issues/72) | [To be recorded] |
 | [Specific question 3] | [What implementation choice depends on the answer?] | [Link] | [To be recorded] |
 
 **Post-presentation follow-up:** [Summarize decisions made, owners of any actions, and links to new or updated GitHub issues/EDLs. Complete after Friday.]
