@@ -68,7 +68,7 @@ Avoid declaring that every open issue has equal priority.
 
 | Priority | Issue or limitation | Impact on users or project readiness | Tracking link |
 | --- | --- | --- | --- |
-| [High / Medium / Low] | [Limitation] | [Why it matters] | [Issue link] |
+| [Medium] | [Add a chaperone confirmation workflow for volunteers under 18] | [This matters because it helps ensure volunteers under 18 have an appropriate chaperone arrangement, gives the organization a record that confirmation is complete, and limits sensitive details to people who need them] | [https://github.com/Community-TOS-Projects/event-volunteer-hub/issues/68] |
 | [High / Medium / Low] | [Limitation] | [Why it matters] | [Issue link] |
 | [High / Medium / Low] | [Limitation] | [Why it matters] | [Issue link] |
 
@@ -136,7 +136,7 @@ Record client responses after the presentation and link follow-up issues/EDLs as
 
 | Question / decision needed | Why the answer matters | Related requirement or issue | Client response / follow-up |
 | --- | --- | --- | --- |
-| [Specific question 1] | [What implementation choice depends on the answer?] | [Link] | [To be recorded] |
+| Should the application support multi-day events, including events that cross midnight or span multiple dates? | Proposal v2.0 is unclear on whether events may run beyond one calendar day. The answer determines whether event dates and times need to be replaced with start and end timestamps, whether shifts may have different dates, and how assignments and attendance should be calculated across dates. Continuing with the current same-day model would reject overnight or multi-date events; adding true multi-date support would require major data-model, validation, scheduling, and migration changes. | Event Time Structure and Shift Requirements, open question 4: “Multi-date Event Shifts”| [To be recorded] |
 | [Specific question 2] | [What implementation choice depends on the answer?] | [Link] | [To be recorded] |
 | [Specific question 3] | [What implementation choice depends on the answer?] | [Link] | [To be recorded] |
 
